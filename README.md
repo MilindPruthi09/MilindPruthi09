@@ -13,9 +13,9 @@ My preparation is strongest in the foundations that clinical ML depends on: **li
 
 ## Featured projects
 
-- **[Clinical Speech Symptom Extraction](https://github.com/MilindPruthi09/updated-audio-to-text-diagnosis-project)** — Speech-to-text + NLP prototype that extracts symptoms from spoken descriptions and predicts likely conditions, with an emphasis on honest evaluation and error analysis.
-- **[End-to-End ML Project](https://github.com/MilindPruthi09/End-to-End-ML-project)** — Modular ML pipeline with a clean `src/` structure, reproducible training, and packaged dependencies. <!-- TODO: replace with what it predicts and its headline result -->
-- **[Olympics In-Depth Analysis](https://github.com/MilindPruthi09/Olympics-In-depth-Analysis-App)** — Interactive Streamlit dashboard exploring 120 years of Summer Olympics data (1896–2016) with medal, country, and athlete-level analysis.
+- **[Clinical Speech Symptom Extraction](https://github.com/MilindPruthi09/clinical-speech-symptom-extraction)** — Research prototype extracting symptoms from spoken/written descriptions (synonym- and negation-aware), ranking likely conditions top-3 with model scores, and evaluated with grouped cross-validation so duplicate symptom vectors cannot leak. Includes an explicit analysis of why the dataset's perfect scores do not imply clinical performance.
+
+- **[Olympics In-Depth Analysis](https://github.com/MilindPruthi09/Olympics-In-depth-Analysis-App)** — Interactive Streamlit dashboard exploring 120 years of Summer Olympics data (1896–2016), with identity-correct athlete counting, team-medal deduplication, unit tests, and a real-data verification script.
 
 ## Currently working on
 
@@ -25,8 +25,6 @@ My preparation is strongest in the foundations that clinical ML depends on: **li
 ## Tools
 
 Python · pandas · NumPy · scikit-learn · XGBoost · spaCy · Streamlit · Flask · SQL · Git
-
-<!-- TODO: add PyTorch etc. only once you have a project here that uses them -->
 
 ## Contact
 
